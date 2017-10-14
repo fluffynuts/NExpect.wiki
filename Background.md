@@ -12,3 +12,17 @@ expect(moo).not.toEqual(cow);
 expect(foo).to.equal(bar);
 expect(moo).not.to.equal(cow);
 ```
+
+Typically, in C#, I'm using [NUnit](http://nunit.org/), so my assertions would have been more like:
+
+```
+Assert.AreEqual(foo, bar);
+// or, the "newer syntax":
+Assert.That(foo, Is.EqualTo(bar));
+// or, with AssertionHelper:
+Expect(foo, Is.EqualTo(bar));
+```
+
+The last syntax was what I settled on in 2016, but in early 2017, AssertionHelper was deprecated - the NUnit team felt that the cost of maintaining it wasn't worth the value to the user-base. They may be right.
+
+Quickly, I whipped up [NUnit.StaticExpect](https://github.com/fluffynuts/NUnit.StaticExpect) (<https://www.nuget.org/packages/nunit.staticexpect>)
