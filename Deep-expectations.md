@@ -1,4 +1,3 @@
-### Deep Equality
 Often, I've needed to test that a complex object (eg one retrieved via an ORM from a database) contains the same data as a reference one. Obviously, this doesn't help:
 ```
 Expect(dbPerson).To.Equal(refPerson);
