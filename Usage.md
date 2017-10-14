@@ -1,0 +1,8 @@
+[[Syntax basics]]
+[[Simple expectations]]
+[[Deep expectations]]
+[[Type expectations]]
+[[Collection expectations]]
+[[Extending with `AddMatcher`]]
+[[Extending with `Compose`]]
+[[Using `IMore` to get `.And`]]
