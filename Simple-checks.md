@@ -49,4 +49,11 @@ Expect(dbPerson).To.Intersection.Equal(new {
 ```
 In the test above, the `Id` was probably db-generated, so not really important. 
 
-*Deep and Intersection equality tests allow testing disparate types.*
+*Deep and Intersection equality tests allow testing disparate types*, so you could have also done the Deep equality testing like so:
+```
+Expect(dbPerson).To.Deep.Equal(new {
+  Id = 42,
+  Name = "Douglas Adams",
+  DateOfBirth = new DateTime(1952, 3, 11)
+});
+```
