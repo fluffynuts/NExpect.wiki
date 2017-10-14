@@ -1,2 +1,3 @@
+* [[Background]]
 * [[Usage]]
   * [[Simple expectations]]
