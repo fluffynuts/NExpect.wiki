@@ -1,5 +1,5 @@
-[[Syntax basics]]
-[[Simple expectations]]
+1. [[Syntax basics]]
+1. [[Simple expectations]]
 [[Deep expectations]]
 [[Type expectations]]
 [[Collection expectations]]
