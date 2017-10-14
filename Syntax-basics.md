@@ -24,4 +24,14 @@ NExpect isn't trying to be opinionated about grammar -- it's just trying to faci
 Expect(foo).Not.To.Not // etc
 ```
 
+Expectations should throw reasonable messages, eg:
+```
+Expect(1).To.Equal(2); // should throw with a message like "Expected 1, but got 2"
+```
+
+But the problem comes in when you have a bunch of expectations and just knowing that one failed on a mismatched value is not enough. So expectations should always allow an optional custom message:
+```
+Expect(person.Legs).To.Equal(2, "people should normally have two legs");
+```
+
 But enough of this -- let's get on to [[Simple checks]]
