@@ -1,5 +1,3 @@
-### Type expectations
-
 You can test the type of an object:
 ```
 Expect(obj).To.Be.An.Instance.Of<IInterface>();
