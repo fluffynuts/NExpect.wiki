@@ -7,4 +7,4 @@ Aiming to provide an assertions library which is
 
 * [[Background]]
 * [[Usage]]
-** [[Syntax basics]]
+  * [[Syntax basics]]
