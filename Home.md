@@ -8,5 +8,5 @@ Aiming to provide an assertions library which is
 ***
 
 * [[Background]]
-* [[Usage]]
+* Usage
   * [[Syntax basics]]
