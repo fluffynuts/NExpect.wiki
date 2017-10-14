@@ -1,5 +1,3 @@
-### Collection expectations
-
 You can assert equality of collections:
 ```
 Expect(strings).To.Be.Equal.To(new[] { "one", "two", "three" });
