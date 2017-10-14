@@ -5,4 +5,6 @@ Aiming to provide an assertions library which is
 * Expressive
 * Extensible
 
-[Background]
+* [[Background]]
+* [[Usage]]
+** [[Syntax basics]]
