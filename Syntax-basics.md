@@ -32,6 +32,7 @@ Expect(1).To.Equal(2); // should throw with a message like "Expected 1, but got 
 But the problem comes in when you have a bunch of expectations and just knowing that one failed on a mismatched value is not enough. So expectations should always allow an optional custom message:
 ```
 Expect(person.Legs).To.Equal(2, "people should normally have two legs");
+// in which case, you'll get your custom message first, followed by the value failure
 ```
 
 But enough of this -- let's get on to [[Simple checks]]
