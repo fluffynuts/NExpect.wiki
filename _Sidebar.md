@@ -2,6 +2,7 @@
 * [[Usage]]
   * [[Syntax basics]]
   * [[Simple expectations]]
+  * [[String expectations]]
   * [[Deep expectations]]
   * [[Type expectations]]
   * [[Collection expectations]]
